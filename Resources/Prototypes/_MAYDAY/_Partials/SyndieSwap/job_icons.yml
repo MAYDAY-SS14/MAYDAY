@@ -1,0 +1,91 @@
+# Command
+- type: !PartialOnly jobIcon
+  id: JobIconCaptain
+  icon:
+    sprite: &icon-rsi /Textures/_MAYDAY/Interface/Misc/job_icons.rsi
+    state: Captain
+
+- type: !PartialOnly jobIcon
+  id: JobIconChiefEngineer
+  icon:
+    sprite: *icon-rsi
+    state: ChiefEngineer
+
+- type: !PartialOnly jobIcon
+  id: JobIconChiefMedicalOfficer
+  icon:
+    sprite: *icon-rsi
+    state: ChiefMedicalOfficer
+
+- type: !PartialOnly jobIcon
+  id: JobIconHeadOfPersonnel
+  icon:
+    sprite: *icon-rsi
+    state: HeadOfPersonnel
+
+- type: !PartialOnly jobIcon
+  id: JobIconHeadOfSecurity
+  icon:
+    sprite: *icon-rsi
+    state: HeadOfSecurity
+
+- type: !PartialOnly jobIcon
+  id: JobIconResearchDirector
+  icon:
+    sprite: *icon-rsi
+    state: ResearchDirector
+
+- type: !PartialOnly jobIcon
+  id: JobIconQuarterMaster
+  icon:
+    sprite: *icon-rsi
+    state: QuarterMaster
+
+# Admin
+- type: !PartialOnly jobIcon
+  id: JobIconCBURN
+  icon:
+    sprite: *icon-rsi
+    state: CBURN
+
+- type: !PartialOnly jobIcon
+  id: JobIconDeathSquad
+  icon:
+    sprite: *icon-rsi
+    state: DeathSquad
+
+- type: !PartialOnly jobIcon
+  id: JobIconERTLeader
+  icon:
+    sprite: *icon-rsi
+    state: ERTLeader
+
+- type: !PartialOnly jobIcon
+  id: JobIconERTChaplain
+  icon:
+    sprite: *icon-rsi
+    state: ERTChaplain
+
+- type: !PartialOnly jobIcon
+  id: JobIconERTEngineer
+  icon:
+    sprite: *icon-rsi
+    state: ERTEngineer
+
+- type: !PartialOnly jobIcon
+  id: JobIconERTSecurity
+  icon:
+    sprite: *icon-rsi
+    state: ERTSecurity
+
+- type: !PartialOnly jobIcon
+  id: JobIconERTMedic
+  icon:
+    sprite: *icon-rsi
+    state: ERTMedical
+
+- type: !PartialOnly jobIcon
+  id: JobIconERTJanitor
+  icon:
+    sprite: *icon-rsi
+    state: ERTJanitor

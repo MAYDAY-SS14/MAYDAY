@@ -1,0 +1,24 @@
+- type: !PartialOnly entity
+  id: BedsheetHOP
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Misc/bedsheets.rsi
+    state: sheethop
+    noRot: true
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Neck/Bedsheets/hop.rsi
+
+- type: !PartialOnly entity
+  id: ToyFigurineCaptain
+  description: A figurine depicting the standard outfit of a captain belonging to a Syndicate vessel.
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Fun/figurines.rsi
+    state: captain
+
+- type: !PartialOnly entity
+  id: ToyFigurineHeadOfPersonnel
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Fun/figurines.rsi
+    state: hop
