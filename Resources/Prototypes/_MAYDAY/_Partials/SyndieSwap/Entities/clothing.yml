@@ -188,3 +188,35 @@
     sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/commandgeneric.rsi
   - type: Clothing
     sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/commandgeneric.rsi
+
+- type: !PartialOnly entity
+  id: ClothingHeadsetCommand
+  components:
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/security.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/security.rsi
+
+- type: !PartialOnly entity
+  id: ClothingHeadsetAltCommand
+  components:
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/security.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/security.rsi
+
+- type: !PartialOnly entity
+  id: ClothingEyesHudCommand
+  components:
+  - type: Sprite
+    sprite: Clothing/Eyes/Hud/sec.rsi
+  - type: Clothing
+    sprite: Clothing/Eyes/Hud/sec.rsi
+
+- type: !PartialOnly entity
+  id: ClothingEyesGlassesCommand
+  components:
+  - type: Sprite
+    sprite: Clothing/Eyes/Glasses/secglasses.rsi
+  - type: Clothing
+    sprite: Clothing/Eyes/Glasses/secglasses.rsi

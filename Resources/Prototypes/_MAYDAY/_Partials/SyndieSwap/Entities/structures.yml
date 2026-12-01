@@ -19,6 +19,14 @@
     stateDoorOpen: hop_open
     stateDoorClosed: hop_door
 
+- type: !PartialOnly entity
+  id: CrateCommandSecure
+  components:
+  - type: Icon
+    sprite: Structures/Storage/Crates/syndicate.rsi
+  - type: Sprite
+    sprite: Structures/Storage/Crates/syndicate.rsi
+
 # Signs
 - type: !PartialOnly entity
   id: SignAiUpload
@@ -68,3 +76,16 @@
   - type: Sprite
     sprite: _MAYDAY/Structures/Wallmounts/signs.rsi
     state: vault
+
+# Airlocks
+- type: !PartialOnly entity
+  id: AirlockCommand
+  components:
+  - type: Sprite
+    sprite: Structures/Doors/Airlocks/Standard/syndicate-base.rsi
+
+- type: !PartialOnly entity
+  id: AirlockCommandGlass
+  components:
+  - type: Sprite
+    sprite: Structures/Doors/Airlocks/Glass/syndicate-base.rsi
