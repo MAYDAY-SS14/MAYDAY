@@ -23,9 +23,9 @@
   id: CrateCommandSecure
   components:
   - type: Icon
-    sprite: Structures/Storage/Crates/syndicate.rsi
+    sprite: Structures/Storage/Crates/syndicate_secure.rsi
   - type: Sprite
-    sprite: Structures/Storage/Crates/syndicate.rsi
+    sprite: Structures/Storage/Crates/syndicate_secure.rsi
 
 # Signs
 - type: !PartialOnly entity
