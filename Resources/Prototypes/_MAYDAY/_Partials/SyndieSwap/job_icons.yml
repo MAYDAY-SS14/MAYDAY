@@ -24,12 +24,6 @@
     state: HeadOfPersonnel
 
 - type: !PartialOnly jobIcon
-  id: JobIconHeadOfSecurity
-  icon:
-    sprite: *icon-rsi
-    state: HeadOfSecurity
-
-- type: !PartialOnly jobIcon
   id: JobIconResearchDirector
   icon:
     sprite: *icon-rsi
