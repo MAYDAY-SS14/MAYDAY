@@ -1,3 +1,27 @@
+# PDAs
+- type: !PartialOnly entity
+  id: CaptainPDA
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-syndi-commander
+  - type: PdaBorderColor
+    borderColor: "#891417"
+
+- type: !PartialOnly entity
+  id: CaptainPDA
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-syndi-corpsman
+  - type: PdaBorderColor
+    borderColor: "#891417"
+
+# Fun
 - type: !PartialOnly entity
   id: BedsheetHOP
   components:
