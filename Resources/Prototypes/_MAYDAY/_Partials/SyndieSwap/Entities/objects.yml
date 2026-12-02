@@ -82,6 +82,34 @@
   - type: Sprite
     state: cpu_security
 
+# Encryption Keys
+- type: !PartialOnly entity
+  id: EncryptionKeyStationMaster
+  components:
+  - type: Sprite
+    layers:
+    - sprite: _MAYDAY/Objects/Devices/encryption_keys.rsi
+      state: cap_label
+
+- type: !PartialOnly entity
+  id: EncryptionKeyStationCommand
+  components:
+  - type: Sprite
+    layers:
+    - sprite: _MAYDAY/Objects/Devices/encryption_keys.rsi
+      state: com_label
+
+# Tools
+- type: !PartialOnly entity
+  id: JetpackCaptain
+  components:
+  - type: Item
+    sprite: Objects/Tanks/Jetpacks/security.rsi
+  - type: Sprite
+    sprite: Objects/Tanks/Jetpacks/security.rsi
+  - type: Clothing
+    sprite: Objects/Tanks/Jetpacks/security.rsi
+
 # Misc
 - type: !PartialOnly entity
   id: BedsheetHOP
@@ -155,14 +183,3 @@
       - state: stamp-inhand-right
       - state: handle-inhand-right
         color: "#5b0000"
-
-# Tools
-- type: !PartialOnly entity
-  id: JetpackCaptain
-  components:
-  - type: Item
-    sprite: Objects/Tanks/Jetpacks/security.rsi
-  - type: Sprite
-    sprite: Objects/Tanks/Jetpacks/security.rsi
-  - type: Clothing
-    sprite: Objects/Tanks/Jetpacks/security.rsi
