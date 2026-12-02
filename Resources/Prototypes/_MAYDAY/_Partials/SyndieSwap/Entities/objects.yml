@@ -196,3 +196,23 @@
   - type: Sprite
     sprite: _MAYDAY/Objects/Misc/pens.rsi
     state: pen_hop
+
+- type: !PartialOnly entity
+  id: PlushieLizardJobCaptain
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/captain.rsi
+  - type: Item
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/captain.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/captain.rsi
+
+- type: !PartialOnly entity
+  id: PlushieLizardJobHeadofpersonnel
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/hop.rsi
+  - type: Item
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/hop.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/hop.rsi
