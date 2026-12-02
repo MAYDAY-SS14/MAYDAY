@@ -1,0 +1,188 @@
+- type: !PartialOnly entity
+  id: PosterLegitNanotrasenLogo
+  name: Syndicate Logo
+  description: A poster depicting the Syndicate logo.
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster2_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitCleanliness
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster3_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitHelpOthers
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster4_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitBuild
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster5_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitBlessThisSpess
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster6_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitScience
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster7_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitIan
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster8_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitObey
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster9_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitWalk
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster10_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitStateLaws
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster11_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitStateLaws
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster12_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitGetYourLEGS
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster15_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitDoNotQuestion
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster16_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitWorkForAFuture
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster17_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitSafetyInternals
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster19_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitSafetyEyeProtection
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster20_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitSafetyReport
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster21_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitReportCrimes
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster22_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitFoamForceAd
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster24_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitPDAAd
+  description: A poster advertising the latest PDA from Syndicate member companies.
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster28_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitNanomichiAd
+  name: Syndmichi Ad
+  description: A poster advertising Syndmichi brand audio cassettes.
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster30_legit
+
+- type: !PartialOnly entity
+  id: PosterLegit12Gauge
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster31_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitNoERP
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster34_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitJustAWeekAway
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster38_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitRenault
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster50_legit
+
+- type: !PartialOnly entity
+  id: PosterLegitNTTGC
+  name: Official Syndicate Trading Card Game
+  description: "An advertisement for the Syndicate's trading card game: BUILD MORE RAMP."
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/posters_rebrand.rsi
+    state: poster51_legit
