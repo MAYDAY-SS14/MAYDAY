@@ -307,7 +307,8 @@
   - type: Sprite
     layers:
       - state: green
-      - state: captain
+      - sprite: _MAYDAY/Markers/jobs.rsi # MAYDAY: resprited job markers
+        state: captain
 
 - type: entity
   id: SpawnPointHeadOfPersonnel
@@ -319,7 +320,8 @@
   - type: Sprite
     layers:
       - state: green
-      - state: hop
+      - sprite: _MAYDAY/Markers/jobs.rsi # MAYDAY: resprited job markers
+        state: hop
 
 # Engineering
 
