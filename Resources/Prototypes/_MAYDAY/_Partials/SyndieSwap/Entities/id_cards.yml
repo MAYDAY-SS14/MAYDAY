@@ -3,6 +3,8 @@
   components:
   - type: Sprite
     sprite: _MAYDAY/Objects/Misc/id_cards.rsi
+  - type: Item
+    sprite: Objects/Misc/id_cards.rsi
 
 - type: !PartialOnly entity
   id: CaptainIDCard
