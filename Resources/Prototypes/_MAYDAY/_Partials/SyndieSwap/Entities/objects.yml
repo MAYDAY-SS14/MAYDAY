@@ -216,3 +216,17 @@
     sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/hop.rsi
   - type: Clothing
     sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/hop.rsi
+
+- type: !PartialOnly entity
+  id: PackageDelivery
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Specific/Cargo/mail_large.rsi
+  - type: Item
+    sprite: _MAYDAY/Objects/Specific/Cargo/mail_large.rsi
+
+- type: !PartialOnly entity
+  id: LetterDelivery
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Specific/Cargo/mail.rsi
