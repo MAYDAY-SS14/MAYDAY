@@ -1,0 +1,91 @@
+# Storage
+- type: !PartialOnly entity
+  id: LockerCaptain
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Storage/closet.rsi
+  - type: EntityStorageVisuals
+    stateBaseClosed: cap
+    stateDoorOpen: cap_open
+    stateDoorClosed: cap_door
+
+- type: !PartialOnly entity
+  id: LockerHeadOfPersonnel
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Storage/closet.rsi
+  - type: EntityStorageVisuals
+    stateBaseClosed: hop
+    stateDoorOpen: hop_open
+    stateDoorClosed: hop_door
+
+- type: !PartialOnly entity
+  id: CrateCommandSecure
+  components:
+  - type: Icon
+    sprite: Structures/Storage/Crates/syndicate_secure.rsi
+  - type: Sprite
+    sprite: Structures/Storage/Crates/syndicate_secure.rsi
+
+# Signs
+- type: !PartialOnly entity
+  id: SignAiUpload
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/signs.rsi
+    state: ai_upload
+
+- type: !PartialOnly entity
+  id: SignBridge
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/signs.rsi
+    state: bridge
+
+- type: !PartialOnly entity
+  id: SignHead
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/signs.rsi
+    state: commander
+
+- type: !PartialOnly entity
+  id: SignConference
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/signs.rsi
+    state: conference_room
+
+- type: !PartialOnly entity
+  id: SignDirectionalBridge
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/signs.rsi
+    state: direction_bridge
+
+- type: !PartialOnly entity
+  id: SignDirectionalHop
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/signs.rsi
+    state: direction_hop
+
+- type: !PartialOnly entity
+  id: SignVault
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Structures/Wallmounts/signs.rsi
+    state: vault
+
+# Airlocks
+- type: !PartialOnly entity
+  id: AirlockCommand
+  components:
+  - type: Sprite
+    sprite: Structures/Doors/Airlocks/Standard/syndicate-base.rsi
+
+- type: !PartialOnly entity
+  id: AirlockCommandGlass
+  components:
+  - type: Sprite
+    sprite: Structures/Doors/Airlocks/Glass/syndicate-base.rsi
