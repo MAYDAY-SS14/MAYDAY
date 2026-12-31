@@ -1,18 +1,16 @@
 - type: soundCollection
   id: LobbyMusic
   files:
-    - /Audio/Lobby/thunderdome.ogg
-    - /Audio/Lobby/absconditus.ogg
-    - /Audio/Lobby/space_asshole.ogg
-    - /Audio/Lobby/the_wizard.ogg
-    - /Audio/Lobby/endless_space.ogg
-    - /Audio/Lobby/singuloose.ogg
-    - /Audio/Lobby/comet_haley.ogg
-    - /Audio/Lobby/title2.ogg
-    - /Audio/Lobby/title3.ogg
-    - /Audio/Lobby/mod.flip-flap.ogg
-    - /Audio/Lobby/Spac_Stac.ogg
-    - /Audio/Lobby/pwmur.ogg
-    - /Audio/Lobby/lasers_rip_apart_the_bulkhead.ogg
-    - /Audio/Lobby/every_light_is_blinking_at_once.ogg
-    - /Audio/Lobby/atomicamnesiammx.ogg
+    # MAYDAY: replaced
+    - /Audio/_MAYDAY/Lobby/battle_against_laughing_satellite.ogg
+    - /Audio/_MAYDAY/Lobby/dark_niagara_nights.ogg
+    - /Audio/_MAYDAY/Lobby/fievre.ogg
+    - /Audio/_MAYDAY/Lobby/hard_hop_9th_system.ogg
+    - /Audio/_MAYDAY/Lobby/heaven-adjacent_v1.1-10.ogg
+    - /Audio/_MAYDAY/Lobby/interrobang.ogg
+    - /Audio/_MAYDAY/Lobby/it_did_it.ogg
+    - /Audio/_MAYDAY/Lobby/jorts_as_a_storage_solution.ogg
+    - /Audio/_MAYDAY/Lobby/kokusai_shingouki_K.ogg
+    - /Audio/_MAYDAY/Lobby/lakeshore_west_line.ogg
+    - /Audio/_MAYDAY/Lobby/solve_for.ogg
+    - /Audio/_MAYDAY/Lobby/ugly_nostalgia.ogg

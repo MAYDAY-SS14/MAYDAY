@@ -1,0 +1,35 @@
+- type: jukebox
+  id: 127AndABit
+  name: JQ + Emoticon - 127 and a bit
+  path:
+    path: /Audio/_MAYDAY/Jukebox/127_and_a_bit.ogg
+
+- type: jukebox
+  id: AcceleratedPmr
+  name: Darius - accelerated PMR
+  path:
+    path: /Audio/_MAYDAY/Jukebox/accelerated_pmr.ogg
+
+- type: jukebox
+  id: Fuzz
+  name: Mayhem - fuZZ
+  path:
+    path: /Audio/_MAYDAY/Jukebox/fuzz.ogg
+
+- type: jukebox
+  id: PleaseDrive
+  name: Darius - please drive
+  path:
+    path: /Audio/_MAYDAY/Jukebox/please_drive.ogg
+
+- type: jukebox
+  id: Stitches
+  name: TRAELMYX - Stitches
+  path:
+    path: /Audio/_MAYDAY/Jukebox/stitches.ogg
+
+- type: jukebox
+  id: TheyFoundTomorrow
+  name: RENREN - They found tomorrow
+  path:
+    path: /Audio/_MAYDAY/Jukebox/they_found_tomorrow.ogg
