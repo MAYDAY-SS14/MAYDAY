@@ -1,0 +1,27 @@
+<Document>
+  # Casebearers
+
+  <Box>
+    [color=#999999][italic]"I was hoping it would never come to this\n
+    ... but then again, nobody ever does."[/italic][/color]
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="BriefcaseBrown" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponPistolViper" Caption=""/>
+  </Box>
+
+  [bold]Casebearers[/bold] are ordinary crew members who have been randomly selected by corporate supervisors to carry a
+  [bold]locked weapons case[/bold] onto the station. The case may only be unlocked by members of [color=yellow]Command[/color],
+  though [bold]state-of-the-art espionage tools[/bold] might do the trick.
+
+  ## Rules of Engagement
+  The instructions given to you were purposefully vague. Since too many different things can go wrong and the stakes are
+  too high not to expect sabotage and betrayal, casebearers are selected at random to bear half the responsibility of the
+  designation of lethal force. The other half falls upon no particular member of Command.
+
+  As casebearer, you are encouraged to act according to your own discretion. To whom you reveal your case (and when) are
+  questions over which you have been given free rein. You may even choose to leave it unattended or with another member
+  of the crew. However, you must be aware that [color=red]subversive elements[/color] may seek out the case and take it
+  from you [bold]by force![/bold]
+
+</Document>
