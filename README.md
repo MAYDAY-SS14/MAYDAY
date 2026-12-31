@@ -60,7 +60,10 @@ Build the server using `dotnet build`.
 
 ## License
 
-All code for the content repository is licensed under the [MIT license](https://github.com/space-wizards/space-station-14/blob/master/LICENSE.TXT).  
+This repository is derived from an upstream project licensed under the [MIT license](https://github.com/space-wizards/space-station-14/blob/master/LICENSE.TXT). Original contributions to this repository are licensed under [AGPLv3](/LICENSE-AGPL-3.0.txt). Check [LEGAL](/LEGAL.md) for more information.
+
+> [!TIP]
+> **If you would like to port AGPL-3.0 code to a non-AGPL fork, please contact us and we will be happy to obtain explicit agreements from the relevant contributors on your behalf.**
 
 Most assets are licensed under [CC-BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) unless stated otherwise. Assets have their license and copyright specified in the metadata file. For example, see the [metadata for a crowbar](https://github.com/space-wizards/space-station-14/blob/master/Resources/Textures/Objects/Tools/crowbar.rsi/meta.json).  
 
