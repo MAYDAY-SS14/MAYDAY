@@ -16,3 +16,5 @@ casebearer-briefing =
 # objective-issuer-casebearer = [color=#FA2A55]The Syndicate[/color]
 
 casebearer-round-end-agent-name = casebearer
+
+guide-entry-casebearers = Casebearers

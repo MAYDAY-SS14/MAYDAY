@@ -1,0 +1,11 @@
+- type: guideEntry
+  id: SupportingRoles
+  name: guide-entry-supporting-roles
+  text: "/ServerInfo/_MAYDAY/Guidebook/MindRoles/Supporting.xml"
+  children:
+  - Casebearers
+
+- type: guideEntry
+  id: Casebearers
+  name: guide-entry-casebearers
+  text: "/ServerInfo/_MAYDAY/Guidebook/MindRoles/Casebearers.xml"
