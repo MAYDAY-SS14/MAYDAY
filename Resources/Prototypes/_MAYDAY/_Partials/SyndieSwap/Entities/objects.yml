@@ -1,0 +1,232 @@
+# Devices
+- type: !PartialOnly entity
+  id: CaptainPDA
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-syndi-commander
+  - type: PdaBorderColor
+    borderColor: "#891417"
+
+- type: !PartialOnly entity
+  id: CaptainPDA
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-syndi-corpsman
+  - type: PdaBorderColor
+    borderColor: "#891417"
+
+- type: !PartialOnly entity
+  id: DoorRemoteCustom
+  components:
+  - type: Sprite
+    layers:
+    - state: door_remotebase
+    - state: door_remotelightscolour
+      color: "#cb0000"
+    - state: door_remotescreencolour
+      color: "#830000"
+
+- type: !PartialOnly entity
+  id: WeaponEnergyTurretCommandControlPanelElectronics
+  components:
+  - type: Sprite
+    sprite: Objects/Misc/module.rsi
+    state: security
+
+- type: !PartialOnly entity
+  id: WeaponEnergyTurretCommandMachineCircuitboard
+  components:
+  - type: Sprite
+    sprite: Objects/Misc/module.rsi
+    state: security
+
+- type: !PartialOnly entity
+  id: StationRecordsComputerCircuitboard
+  components:
+  - type: Sprite
+    state: cpu_security
+
+- type: !PartialOnly entity
+  id: FundingAllocationComputerCircuitboard
+  components:
+  - type: Sprite
+    state: cpu_security
+
+- type: !PartialOnly entity
+  id: IDComputerCircuitboard
+  components:
+  - type: Sprite
+    state: cpu_security
+
+- type: !PartialOnly entity
+  id: CommsComputerCircuitboard
+  components:
+  - type: Sprite
+    state: cpu_security
+
+- type: !PartialOnly entity
+  id: ComputerIFFCircuitboard
+  components:
+  - type: Sprite
+    state: cpu_security
+
+- type: !PartialOnly entity
+  id: StationTeleportersControlCircuitboard
+  components:
+  - type: Sprite
+    state: cpu_security
+
+# Encryption Keys
+- type: !PartialOnly entity
+  id: EncryptionKeyStationMaster
+  components:
+  - type: Sprite
+    layers:
+    - sprite: _MAYDAY/Objects/Devices/encryption_keys.rsi
+      state: cap_label
+
+- type: !PartialOnly entity
+  id: EncryptionKeyStationCommand
+  components:
+  - type: Sprite
+    layers:
+    - sprite: _MAYDAY/Objects/Devices/encryption_keys.rsi
+      state: com_label
+
+# Misc
+- type: !PartialOnly entity
+  id: BedsheetHOP
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Misc/bedsheets.rsi
+    state: sheethop
+    noRot: true
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Neck/Bedsheets/hop.rsi
+
+- type: !PartialOnly entity
+  id: BedsheetCaptain
+  components:
+  - type: Sprite
+    state: sheetsyndie
+  - type: Clothing
+    sprite: Clothing/Neck/Bedsheets/syndie.rsi
+
+- type: !PartialOnly entity
+  id: ToyFigurineCaptain
+  description: A figurine depicting the standard outfit of a captain belonging to a Syndicate vessel.
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Fun/figurines.rsi
+    state: captain
+
+- type: !PartialOnly entity
+  id: ToyFigurineHeadOfPersonnel
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Fun/figurines.rsi
+    state: hop
+
+- type: !PartialOnly entity
+  id: RubberStampCaptain
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-captain
+    stampedColor: "#cc0000"
+    stampState: "paper_stamp-hos"
+  - type: Sprite
+    state: stamp-hos
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: stamp-inhand-left
+      - state: handle-inhand-left
+        color: "#cc0000"
+      right:
+      - state: stamp-inhand-right
+      - state: handle-inhand-right
+        color: "#cc0000"
+
+- type: !PartialOnly entity
+  id: RubberStampHop
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-hop
+    stampedColor: "#5b0000"
+    stampState: "paper_stamp-warden"
+  - type: Sprite
+    state: stamp-warden
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: stamp-inhand-left
+      - state: handle-inhand-left
+        color: "#5b0000"
+      right:
+      - state: stamp-inhand-right
+      - state: handle-inhand-right
+        color: "#5b0000"
+
+- type: !PartialOnly entity
+  id: JetpackCaptain
+  components:
+  - type: Item
+    sprite: Objects/Tanks/Jetpacks/security.rsi
+  - type: Sprite
+    sprite: Objects/Tanks/Jetpacks/security.rsi
+  - type: Clothing
+    sprite: Objects/Tanks/Jetpacks/security.rsi
+
+- type: !PartialOnly entity
+  id: PenCap
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Misc/pens.rsi
+    state: pen_cap
+
+- type: !PartialOnly entity
+  id: PenHop
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Misc/pens.rsi
+    state: pen_hop
+
+- type: !PartialOnly entity
+  id: PlushieLizardJobCaptain
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/captain.rsi
+  - type: Item
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/captain.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/captain.rsi
+
+- type: !PartialOnly entity
+  id: PlushieLizardJobHeadofpersonnel
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/hop.rsi
+  - type: Item
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/hop.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Objects/Fun/plushielizard_jobs/hop.rsi
+
+- type: !PartialOnly entity
+  id: PackageDelivery
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Specific/Cargo/mail_large.rsi
+  - type: Item
+    sprite: _MAYDAY/Objects/Specific/Cargo/mail_large.rsi
+
+- type: !PartialOnly entity
+  id: LetterDelivery
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Specific/Cargo/mail.rsi

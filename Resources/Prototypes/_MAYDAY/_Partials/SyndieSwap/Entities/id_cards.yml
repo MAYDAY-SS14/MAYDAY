@@ -1,0 +1,181 @@
+- type: !PartialOnly entity
+  id: IDCardStandard
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Objects/Misc/id_cards.rsi
+  - type: Item
+    sprite: Objects/Misc/id_cards.rsi
+
+- type: !PartialOnly entity
+  id: CaptainIDCard
+  components:
+  - type: Sprite
+    layers:
+    - state: stripe_top
+      color: &color-command-top "#e80c0c"
+    - state: stripe_bottom
+      color: &color-command-bottom "#960606"
+    - sprite: &icon-rsi _MAYDAY/Interface/Misc/job_icons.rsi
+      offset: &icon-offset -0.09375, 0.0625 #3 pixels left, 2 pixels up
+      state: Captain
+
+- type: !PartialOnly entity
+  id: HoPIDCard
+  components:
+  - type: Sprite
+    layers:
+    - state: stripe_top
+      color: *color-command-top
+    - state: stripe_bottom
+      color: *color-command-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: HeadOfPersonnel
+
+- type: !PartialOnly entity
+  id: CEIDCard
+  components:
+  - type: Sprite
+    layers:
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: ChiefEngineer
+
+- type: !PartialOnly entity
+  id: CMOIDCard
+  components:
+  - type: Sprite
+    layers:
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: ChiefMedicalOfficer
+
+- type: !PartialOnly entity
+  id: RDIDCard
+  components:
+  - type: Sprite
+    layers:
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: ResearchDirector
+
+- type: !PartialOnly entity
+  id: QuartermasterIDCard
+  components:
+  - type: Sprite
+    layers:
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: QuarterMaster
+
+- type: !PartialOnly entity
+  id: ERTLeaderIDCard
+  components:
+  - type: Sprite
+    layers:
+    - state: black
+    - state: stripe_top
+      color: *color-command-top
+    - state: stripe_bottom
+      color: *color-command-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: ERTLeader
+
+- type: !PartialOnly entity
+  id: ERTChaplainIDCard
+  components:
+  - type: Sprite
+    layers:
+    - state: black
+    - state: stripe_top
+      color: *color-command-top
+    - state: stripe_bottom
+      color: *color-command-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: ERTChaplain
+
+- type: !PartialOnly entity
+  id: ERTEngineerIDCard
+  components:
+  - type: Sprite
+    layers:
+    - state: black
+    - state: stripe_top
+      color: *color-command-top
+    - state: stripe_bottom
+      color: *color-command-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: ERTEngineer
+
+- type: !PartialOnly entity
+  id: ERTJanitorIDCard
+  components:
+  - type: Sprite
+    layers:
+    - state: black
+    - state: stripe_top
+      color: *color-command-top
+    - state: stripe_bottom
+      color: *color-command-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: ERTJanitor
+
+- type: !PartialOnly entity
+  id: ERTMedicIDCard
+  components:
+  - type: Sprite
+    layers:
+    - state: black
+    - state: stripe_top
+      color: *color-command-top
+    - state: stripe_bottom
+      color: *color-command-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: ERTMedical
+
+- type: !PartialOnly entity
+  id: ERTSecurityIDCard
+  components:
+  - type: Sprite
+    layers:
+    - state: black
+    - state: stripe_top
+      color: *color-command-top
+    - state: stripe_bottom
+      color: *color-command-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: ERTSecurity
+
+- type: !PartialOnly entity
+  id: CentcomIDCardDeathsquad
+  components:
+  - type: Sprite
+    layers:
+    - state: black
+    - state: stripe_top
+      color: *color-command-top
+    - state: stripe_bottom
+      color: *color-command-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: DeathSquad
+
+- type: !PartialOnly entity
+  id: CBURNIDcard
+  components:
+  - type: Sprite
+    layers:
+    - state: black
+    - state: stripe_top
+      color: *color-command-top
+    - state: stripe_bottom
+      color: *color-command-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: CBURN

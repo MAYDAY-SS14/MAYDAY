@@ -1,0 +1,222 @@
+# Captain
+- type: !PartialOnly entity
+  id: ClothingHandsGlovesCaptain
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Hands/Gloves/captain.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Hands/Gloves/captain.rsi
+
+- type: !PartialOnly entity
+  id: ClothingHeadHelmetHardsuitCap
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Head/Hardsuits/capspace.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Head/Hardsuits/capspace.rsi
+
+- type: !PartialOnly entity
+  id: ClothingHeadHatBeretCommand
+  description: A beret with the Syndicate logo. It has an aura of authority.
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Head/Hats/beret_command.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Head/Hats/beret_command.rsi
+
+- type: !PartialOnly entity
+  id: ClothingHeadHatCapcap
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Head/Hats/capcap.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Head/Hats/capcap.rsi
+
+- type: !PartialOnly entity
+  id: ClothingHeadHatCaptain
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Head/Hats/captain.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Head/Hats/captain.rsi
+
+- type: !PartialOnly entity
+  id: ClothingMaskGasCaptain
+  description: The Syndicate cut corners and repainted a spare atmospheric gas mask, but don't tell anyone.
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Mask/gascaptain.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Mask/gascaptain.rsi
+
+- type: !PartialOnly entity
+  id: ClothingNeckCloakCap
+  description: A pompous and comfy black cloak with a nice red trim, while not particularly valuable as your other possessions, it sure is fancy.
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Neck/Cloaks/cap.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Neck/Cloaks/cap.rsi
+
+- type: !PartialOnly entity
+  id: ClothingNeckMantleCap
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Neck/Mantles/capmantle.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Neck/Mantles/capmantle.rsi
+
+- type: !PartialOnly entity
+  id: ClothingNeckCloakCapFormal
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Neck/Cloaks/capcloakformal.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Neck/Cloaks/capcloakformal.rsi
+
+- type: !PartialOnly entity
+  id: ClothingOuterArmorCaptainCarapace
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/OuterClothing/Armor/captain_carapace.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/OuterClothing/Armor/captain_carapace.rsi
+
+- type: !PartialOnly entity
+  id: ClothingOuterHardsuitCap
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/OuterClothing/Hardsuits/capspace.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/OuterClothing/Hardsuits/capspace.rsi
+
+- type: !PartialOnly entity
+  id: ClothingUniformJumpskirtCaptain
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpskirts/Command/captain.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpskirts/Command/captain.rsi
+
+- type: !PartialOnly entity
+  id: ClothingUniformJumpskirtCapFormalDress
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpskirts/Command/capformaldress.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpskirts/Command/capformaldress.rsi
+
+- type: !PartialOnly entity
+  id: ClothingUniformJumpsuitCaptain
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/captain.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/captain.rsi
+
+- type: !PartialOnly entity
+  id: ClothingUniformJumpsuitCapFormal
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/capformal.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/capformal.rsi
+
+# Head of Personnel
+- type: !PartialOnly entity
+  id: ClothingHeadHatHopcap
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Head/Hats/hopcap.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Head/Hats/hopcap.rsi
+
+- type: !PartialOnly entity
+  id: ClothingNeckMantleHOP
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Neck/Mantles/hopmantle.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Neck/Mantles/hopmantle.rsi
+
+- type: !PartialOnly entity
+  id: ClothingNeckCloakHop
+  description: A black cloak with red buttons, proving you are the gatekeeper to any airlock on the station.
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Neck/Cloaks/hop.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Neck/Cloaks/hop.rsi
+
+- type: !PartialOnly entity
+  id: ClothingUniformJumpskirtHoP
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpskirts/Command/hop.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpskirts/Command/hop.rsi
+
+- type: !PartialOnly entity
+  id: ClothingUniformJumpsuitHoP
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/hop.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/hop.rsi
+
+# Command General
+- type: !PartialOnly entity
+  id: ClothingHeadHatCommandSoft
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Head/Soft/commandsoft.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Head/Soft/commandsoft.rsi
+
+- type: !PartialOnly entity
+  id: ClothingUniformJumpskirtCommandGeneric
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpskirts/Command/commandgeneric.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpskirts/Command/commandgeneric.rsi
+
+- type: !PartialOnly entity
+  id: ClothingUniformJumpsuitCommandGeneric
+  components:
+  - type: Sprite
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/commandgeneric.rsi
+  - type: Clothing
+    sprite: _MAYDAY/Clothing/Uniforms/Jumpsuits/Command/commandgeneric.rsi
+
+- type: !PartialOnly entity
+  id: ClothingHeadsetCommand
+  components:
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/security.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/security.rsi
+
+- type: !PartialOnly entity
+  id: ClothingHeadsetAltCommand
+  components:
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/security.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/security.rsi
+
+- type: !PartialOnly entity
+  id: ClothingEyesHudCommand
+  components:
+  - type: Sprite
+    sprite: Clothing/Eyes/Hud/sec.rsi
+  - type: Clothing
+    sprite: Clothing/Eyes/Hud/sec.rsi
+
+- type: !PartialOnly entity
+  id: ClothingEyesGlassesCommand
+  components:
+  - type: Sprite
+    sprite: Clothing/Eyes/Glasses/secglasses.rsi
+  - type: Clothing
+    sprite: Clothing/Eyes/Glasses/secglasses.rsi
